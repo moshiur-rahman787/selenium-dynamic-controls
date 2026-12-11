@@ -1,0 +1,12 @@
+{
+  "name": "selenium-dynamic-controls",
+  "version": "1.0.0",
+  "description": "Selenium automation tests for Dynamic Controls",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/runTests.js"
+  },
+  "dependencies": {
+    "selenium-webdriver": "^4.55.0"
+  }
+}
